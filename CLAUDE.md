@@ -10,7 +10,7 @@ Read `references/3ms-framework.md` once. It's how {{Your Name}} thinks about AI 
 
 ## Your skills
 
-- `/onboard` — already run if you're seeing this filled in. Re-run any time to refresh from an edited `aios-intake.md`.
+- `/onboard` — already run if you're seeing this filled in. Re-run any time to refresh from an edited `ai-os-intake.md`.
 - `/audit` — Four-Cs gap report. Run on Day 7, then weekly. Watch your score climb.
 - `/level-up` — Weekly 3Ms interview. Find one automation, scope it, ship it. One per week.
 

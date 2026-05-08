@@ -16,7 +16,7 @@ The AIOS structure should look like a small, well-run business. Not a hoarder's 
 | `archives/` | Old files. Don't delete — move here. |
 | `connections.md` | Registry of every system your AIOS can reach. |
 | `.claude/skills/` | Your skills: `/onboard`, `/audit`, `/level-up`. Add more via `/level-up`. |
-| `aios-intake.md` | Source-of-truth for `/onboard`. Edit and re-run any time. |
+| `ai-os-intake.md` | Source-of-truth for `/onboard`. Edit and re-run any time. |
 | `CLAUDE.md` | Root operating manual. Filled by `/onboard`. Edit when your role/voice changes. |
 
 ---
